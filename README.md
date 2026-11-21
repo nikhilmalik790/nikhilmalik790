@@ -84,6 +84,12 @@ Hi, I'm **Nikhil Malik** — a Web Developer passionate about building meaningfu
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=nikhilmalik790&repo=deep_learning&theme=tokyonight" />
 </a>
 
+<!-- <a href="https://github.com/nikhilmalik790/deep_learning">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=nikhilmalik790&repo=deep_learning&theme=tokyonight" />
+</a> -->
+
+
+
 </div>
 
 ## 📊 GitHub Statistics
