@@ -68,6 +68,10 @@ Hi, I'm **Nikhil Malik** — a Web Developer passionate about building meaningfu
 
 <div align="center">
 
+<a href="https://github.com/nikhilmalik790/_PaisaPilot_">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=nikhilmalik790&repo=_PaisaPilot_&theme=tokyonight" />
+</a>
+
 <a href="https://github.com/nikhilmalik790/bike_app">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=nikhilmalik790&repo=bike_app&theme=tokyonight" />
 </a>
